@@ -1,0 +1,20 @@
+{
+  "name": "rtfparse",
+  "package": "rtfparse",
+  "version": "1.0.0",
+  "title": "مكتبة rtfparse — مكتبة rtfparse للغة APL للغة APL",
+  "description": "مكتبة rtfparse للغة APL. كلمات عربية للغة APL تلف حزمة rtfparse.",
+  "entry": "rtfparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rtfparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rtfparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rtfparse"
+}
